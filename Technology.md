@@ -1,6 +1,6 @@
 We are using google cloud for anything related to label detecion, and buckets
 
-For our SQL database engine we are using MySQL
+Our SDK is also from google, refer to google cloud's documentation if you have problems connection with google cloud CLI
 
 and for the code language C#
 
